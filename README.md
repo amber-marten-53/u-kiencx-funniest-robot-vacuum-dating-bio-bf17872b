@@ -4,7 +4,7 @@
 [![Rank](https://make.fun/amber-marten-53/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/rank.svg)](https://make.fun/competitions/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
 [![Reward](https://make.fun/amber-marten-53/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b/reward.svg)](https://make.fun/competitions/u-kiencx-funniest-robot-vacuum-dating-bio-bf17872b)
 
-An original dating-app bio from a robot vacuum whose cleaning job has complicated its love life. The joke treats ordinary debris as suspicious romantic evidence.
+An original dating-app bio from a robot vacuum whose cleaning job has complicated its love life. A strand of hair caught in its brush becomes romantic evidence, and its truthful work excuse sounds hopelessly guilty.
 
 ## Run
 
